@@ -22,6 +22,8 @@
 
 | Flagship | Layer & Highlight | Tech Stack |
 | --- | --- | --- |
+| [**SafeAge-ROS2**](https://github.com/Sver0411/SafeAge-ROS2) | **L4 Wireless CPS** · Age- and delay-aware multi-robot safety control with compound exit reservations (`237/240` safe fleets, `0` deadlocks), exact minimax information bounds, causal `±30 s` clock inversion, and zero-allocation C++17 / lwIP / Unix route actuators (`20/20` audit gates) | `C++17` `Python` `ROS 2` |
+| [**ShiftProof-CSI**](https://github.com/Sver0411/ShiftProof-CSI) | **L1 Wireless Sensing** · Physics-invariant Wi-Fi CSI sanitization (`9.11e-15` nuisance cancellation), single-link static-multipath impossibility proof, bit-exact canonical C11 across `27,648` windows, and byte-reproducible ESP32-S3 ESP-IDF v5.4.4 firmware (`7,696 B` RAM, `18/18` audit gates) | `C11` `Python` `ESP32-S3` |
 | [**IoT-MPQUIC-Scheduler**](https://github.com/Sver0411/IoT-MPQUIC-Scheduler) | **L3 Transport** · `DH-QUIC` in userspace `XQUIC` + `BoringSSL` with deadline-timed fragment rescue and causal clock-bounded conformal control. Audited across 1,024 encrypted connections over Wi-Fi + 5G + LEO using `netns`/`tc-netem`, with TCP CUBIC on a shared 2 Mbps FIFO · [**Paper**](https://github.com/Sver0411/IoT-MPQUIC-Scheduler/blob/main/papers/dh-quic/manuscript.pdf) | `C` `Python` `MPQUIC` |
 | [**sqrtw-aoi-csit-artifacts**](https://github.com/Sver0411/sqrtw-aoi-csit-artifacts) | **L3 Theory** · Adversarial Age-of-Information scheduling with current CSIT. Exact minimax ratios of `3+2√2` for deterministic `SqrtW-MA-CSIT` and `2+√3` for randomized water-filling `SqrtW-WF`, with 100% exact rational proof certificates and a `1.33 µs/slot` C++17 kernel (`N=1024`) | `C++17` `Python` `AoI` |
 | [**TAIS**](https://github.com/Sver0411/TAIS) | **L2 Hub** · Trust-aware closed-loop sensing with a zero-allocation C11 kernel (`3.25 KB` RAM on ESP32-S3), 24 real E220 LoRa hardware traces, and spatial drift identifiability on the 54-mote Intel Berkeley dataset · [**Paper**](https://github.com/Sver0411/TAIS/blob/main/papers/tais-closed-loop/manuscript.pdf) | `C11` `Python` `ESP32-S3` |
@@ -33,9 +35,9 @@
 
 ```mermaid
 flowchart LR
-    L1["L1 · Reliable Sensing<br/>SensorTrust (C11)"] --> L2["L2 · Adaptive Observation<br/>AdaptiveSense · TAIS"]
+    L1["L1 · Reliable Sensing<br/>SensorTrust (C11)<br/>ShiftProof-CSI"] --> L2["L2 · Adaptive Observation<br/>AdaptiveSense · TAIS"]
     L2 --> L3["L3 · Networking & Scheduling<br/>EventGuard-LoRa · NetAdapt-IoT<br/>IoT-MPQUIC-Scheduler<br/>sqrtw-aoi-csit-artifacts"]
-    L3 --> L4["L4 · Edge AI & CPS Validation<br/>AgriTinyVision · TinyEdgeBench<br/>EdgeFaultLab · AgriTwin-CPS<br/>Smart-Agriculture-Edge-AI"]
+    L3 --> L4["L4 · Edge AI & CPS Validation<br/>SafeAge-ROS2 · AgriTinyVision<br/>TinyEdgeBench · EdgeFaultLab<br/>AgriTwin-CPS · Smart-Agriculture-Edge-AI"]
 ```
 
 <div align="center"><sub>PLAYER SVER0411 · EDGE SYSTEMS BUILDER · PRESS START TO EXPLORE</sub></div>
